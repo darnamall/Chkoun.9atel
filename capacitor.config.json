@@ -1,0 +1,15 @@
+{
+  "appId": "com.darnamall.chkoun9atel",
+  "appName": "شكون القاتل؟",
+  "webDir": "dist",
+  "server": {
+    "url": "https://chkoun9atel.ai.studio/",
+    "cleartext": false,
+    "allowNavigation": [
+      "chkoun9atel.ai.studio"
+    ]
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
