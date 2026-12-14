@@ -33,6 +33,8 @@ jobs:
         uses: android-actions/setup-android@v3
       - name: Install dependencies
         run: npm install
+      - name: Build web assets
+        run: npm run build
       - name: Prepare app icon from the game's existing favicon
         run: |
           sudo apt-get update
