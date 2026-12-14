@@ -1,0 +1,6 @@
+{
+  "name": "قضية القصر — لعبة التحقيق",
+  "description": "لعبة تحقيق جماعية أونلاين مع الأصدقاء لاكتشاف القاتل وأداة الجريمة والمكان عبر أوراق البراءة والاعتراض السري.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
