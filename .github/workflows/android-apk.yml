@@ -39,10 +39,10 @@ jobs:
           mkdir -p assets
           convert public/favicon.ico[0] -background '#0B0F17' -alpha remove -alpha off -gravity center -resize 900x900 -extent 1024x1024 assets/icon-only.png
           cp assets/icon-only.png assets/splash.png
-      - name: Generate Android icons
-        run: npx capacitor-assets generate --android
       - name: Create Android project
         run: npx cap add android
+      - name: Generate Android icons
+        run: npx capacitor-assets generate --android
       - name: Sync Capacitor
         run: npx cap sync android
       - name: Build installable debug APK
